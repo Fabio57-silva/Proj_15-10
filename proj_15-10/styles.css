@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cor-neon: #08d5f0;
+    --cor-gradiente-1: #D7D3FF;
+    --cor-gradiente-2: #7063f0;
+    --cor-branca: #ffffff;
+    --cor-texto: #2A2A2A;
+    --box-shadow: 0 2px 15px #D7D3FF; 
+    --box-shadow-down: 15px 15px 15px 15px #7063f0; 
+}
+
+header {
+    background-color: var(--cor-branca);
+    padding: 1rem 2rem;
+    box-shadow: var(--box-shadow);
+    max-width: 100%;
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main{
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cont{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+form{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.pergunta{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.tarefas{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 80px;
+}
+
+
+.title{
+    color: #7063f0;
+}
+
+button{
+    background-color: #7063f0;
+    color: white;
+    border: 1px solid #7063f0;
+    border-radius: 8px;
+    width: 100px;
+    height: 45px;
+}
+
+button:hover{
+    background-color: #5747e7;
+    box-shadow: 0 0 20px #4a3bcb;
+}
+
+input{
+    width: 85%;
+    height: 45px;
+    box-sizing: border-box;
+    padding: 2%;
+    background-color: #D7D3FF;
+    border: 1px solid #7063f0;
+    border-radius: 8px;
+}
+
+input::placeholder{
+    color: #7063f0;
+}
+
+html,body{
+    overflow-x: hidden;
+}
+
+.quant{
+    width: 45%;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column
+    ;
+}
+
+.lista-tarefas {
+  list-style: none;
+  padding: 0;
+}
+
+.tarefa-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #4a3bcb;
+}
+
+.tarefa-item p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.tarefa-item small {
+  margin-left: 10px;
+  color: #7063f0;
+  width: 500px;
+  height: 70px;
+}
